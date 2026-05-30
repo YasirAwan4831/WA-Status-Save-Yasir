@@ -1,12 +1,18 @@
-# 🚀 WA-Status-Save-Yasir
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg" width="120" alt="WA Status Save Yasir"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg" width="140" alt="WA Status Save Yasir"/>
 
-# WA Status Save Yasir
+#  WhatsApp Status Save Yasir
 
 ### Production-Grade WhatsApp Web Status Downloader Chrome Extension
+
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=25D366&center=true&vCenter=true&width=650&lines=Download+Image+%26+Video+Statuses;Batch+Download+Support;Automatic+Status+Saving;Modern+Dark+Mode+Experience;Built+with+React+%2B+TypeScript+%2B+Vite;Powered+by+Chrome+Manifest+V3" alt="Typing SVG" />
+</p>
+
+</div>
+
 
 Download WhatsApp Web image and video statuses with a modern, fast, and enterprise-level Chrome Extension built using React, TypeScript, Vite, and Manifest V3.
 
@@ -522,12 +528,47 @@ This project is licensed under the MIT License.
 
 ---
 
+## 👤 About the Developer
+
+<div align="center">
+
+<!-- REPLACE THE PLACEHOLDERS BELOW WITH YOUR ACTUAL DETAILS -->
+
+
+| Platform | Link |
+|:---|:---|
+| 🌐 **Portfolio** | [yasirawaninfo.vercel.app](https://yasirawaninfo.vercel.app/) |
+| 💼 **LinkedIn** | [linkedin.com/in/yasirawan4831](https://linkedin.com/in/yasirawan4831) |
+| ▶️ **YouTube** | [youtube.com/@YasirTech-t1d](https://www.youtube.com/@YasirTech-t1d) |
+| 🐙 **GitHub** | [github.com/YasirAwan4831](https://github.com/YasirAwan4831) |
+| 🐦 **X (Twitter)** | [x.com/yasirawan4831](https://x.com/yasirawan4831) |
+| 📸 **Instagram** | [instagram.com/yasirawan4831](https://instagram.com/yasirawan4831) |
+| 🔗 **Linktree** | [yasirawan4831.github.io/futuristic-links-dashboard](https://yasirawan4831.github.io/futuristic-links-dashboard/) |
+| 📧 **Email** | my3154831409@gmail.com |
+
+<!-- BADGES — REPLACE YOUR_USERNAME WITH YOUR ACTUAL GITHUB USERNAME -->
+<!--
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=vercel)](YOUR_PORTFOLIO_URL)
+-->
+
+</div>
+
+
+
+---
+
 <div align="center">
 
 ### ⭐ If you like this project, don't forget to give it a Star ⭐
 
-Made with ❤️ by Yasir
+---
 
-**WA-Status-Save-Yasir**
+<div align="center">
+
+<img
+src="https://capsule-render.vercel.app/api?type=waving&color=0:25D366,100:075E54&height=160&section=footer&text=WA%20Status%20Save%20Yasir&fontSize=34&fontColor=ffffff&animation=twinkling&fontAlignY=68&desc=Built%20with%20React%20•%20TypeScript%20•%20Manifest%20V3&descAlignY=88&descSize=14"
+/>
 
 </div>
