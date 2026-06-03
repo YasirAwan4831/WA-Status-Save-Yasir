@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wa-green: #25D366; --wa-teal: #128C7E;
+  --bg-base: #0a0e13; --bg-surface: #111418;
+  --bg-elevated: #181d24; --bg-overlay: #1e2530;
+  --bg-hover: rgba(255,255,255,0.04); --bg-active: rgba(37,211,102,0.08);
+  --text-primary: #e8eaed; --text-secondary: #8b949e; --text-muted: #484f58;
+  --border-subtle: rgba(255,255,255,0.06); --border-default: rgba(255,255,255,0.10);
+  --border-accent: rgba(37,211,102,0.30);
+  --shadow-glow: 0 0 20px rgba(37,211,102,0.25);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-font-smoothing: antialiased; }
+body {
+  width: 380px; height: 560px; overflow: hidden;
+  background: var(--bg-base); color: var(--text-primary);
+  font-family: 'Sora', system-ui, sans-serif; font-size: 14px; line-height: 1.5;
+}
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-default); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border-accent); }
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--wa-green), #4ade80);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.stat-badge {
+  display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px;
+  background: var(--bg-active); border: 1px solid var(--border-accent);
+  border-radius: 999px; font-size: 11px; font-weight: 600; color: var(--wa-green);
+}
+.shimmer-bg {
+  background: linear-gradient(90deg, var(--bg-elevated) 0%, var(--bg-overlay) 50%, var(--bg-elevated) 100%);
+  background-size: 200% 100%; animation: shimmer 1.5s ease infinite;
+}
+@keyframes shimmer { 0%{background-position:-200% center} 100%{background-position:200% center} }

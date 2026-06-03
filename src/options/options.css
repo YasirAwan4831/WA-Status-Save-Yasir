@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap');
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Sora', system-ui, sans-serif; background: #0a0e13; color: #e8eaed; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+.options-root { min-height: 100vh; display: flex; justify-content: center; padding: 48px 24px; }
+.options-container { width: 100%; max-width: 680px; }
+.options-header { margin-bottom: 36px; }
+.options-logo { display: flex; align-items: center; gap: 16px; }
+.options-logo span { font-size: 48px; line-height: 1; }
+.options-logo h1 { font-size: 24px; font-weight: 700; background: linear-gradient(135deg,#25D366,#4ade80); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.options-logo p { font-size: 13px; color: #6e7681; margin-top: 2px; }
+.options-main { display: flex; flex-direction: column; gap: 14px; }
+.options-card { background: #111418; border: 1px solid rgba(255,255,255,0.07); border-radius: 16px; padding: 24px; }
+.options-card--accent { background: rgba(37,211,102,0.05); border-color: rgba(37,211,102,0.2); }
+.options-card h2 { font-size: 15px; font-weight: 600; color: #e8eaed; margin-bottom: 12px; }
+.options-card p { font-size: 13px; color: #8b949e; line-height: 1.7; }
+.options-card ol, .options-card ul { padding-left: 20px; font-size: 13px; color: #8b949e; line-height: 1.9; }
+.options-card strong { color: #cdd9e5; font-weight: 600; }
+.options-footer { margin-top: 36px; text-align: center; font-size: 12px; color: #484f58; }
